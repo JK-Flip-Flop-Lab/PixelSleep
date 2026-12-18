@@ -1,0 +1,39 @@
+# Local configuration and credentials
+.env
+.env.*
+*.dpapi
+bedtime_sync.json
+bedtime_sync.tmp
+local.properties
+*.jks
+*.keystore
+
+# Android
+.gradle/
+.idea/
+*.iml
+build/
+*.apk
+*.aab
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# STM32CubeIDE
+Debug/
+Release/
+*.elf
+*.o
+*.map
+*.hex
+*.bin
+*.su
+*.cyclo
+.metadata/
+
+# Editor / OS files
+*.bak
+.DS_Store
+Thumbs.db
